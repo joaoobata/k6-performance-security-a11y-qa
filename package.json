@@ -1,0 +1,20 @@
+{
+  "name": "k6-performance-security-a11y-qa",
+  "version": "1.0.0",
+  "description": "Engenharia de Qualidade Moderna: Performance com Grafana k6, Segurança de API (OWASP Top 10) e Acessibilidade WCAG com @axe-core/playwright",
+  "scripts": {
+    "test:security": "playwright test tests/security",
+    "test:a11y": "playwright test tests/a11y",
+    "test": "playwright test",
+    "k6:smoke": "k6 run k6/smoke-test.js",
+    "k6:load": "k6 run k6/load-test.js",
+    "k6:stress": "k6 run k6/stress-test.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.6.3"
+  },
+  "author": "João Obata",
+  "license": "MIT"
+}
